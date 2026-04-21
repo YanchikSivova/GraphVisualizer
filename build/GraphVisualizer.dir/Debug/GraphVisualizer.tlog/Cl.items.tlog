@@ -1,0 +1,8 @@
+C:\dev\GraphVisualizer\build\GraphVisualizer_autogen\mocs_compilation_Debug.cpp;C:\dev\GraphVisualizer\build\GraphVisualizer.dir\Debug\mocs_compilation_Debug.obj
+C:\dev\GraphVisualizer\src\main.cpp;C:\dev\GraphVisualizer\build\GraphVisualizer.dir\Debug\main.obj
+C:\dev\GraphVisualizer\src\MainWindow.cpp;C:\dev\GraphVisualizer\build\GraphVisualizer.dir\Debug\MainWindow.obj
+C:\dev\GraphVisualizer\src\GraphBuilder.cpp;C:\dev\GraphVisualizer\build\GraphVisualizer.dir\Debug\GraphBuilder.obj
+C:\dev\GraphVisualizer\src\MatrixFileParser.cpp;C:\dev\GraphVisualizer\build\GraphVisualizer.dir\Debug\MatrixFileParser.obj
+C:\dev\GraphVisualizer\src\LayoutEngine.cpp;C:\dev\GraphVisualizer\build\GraphVisualizer.dir\Debug\LayoutEngine.obj
+C:\dev\GraphVisualizer\src\SvgRenderer.cpp;C:\dev\GraphVisualizer\build\GraphVisualizer.dir\Debug\SvgRenderer.obj
+C:\dev\GraphVisualizer\src\GraphPreviewWidget.cpp;C:\dev\GraphVisualizer\build\GraphVisualizer.dir\Debug\GraphPreviewWidget.obj
