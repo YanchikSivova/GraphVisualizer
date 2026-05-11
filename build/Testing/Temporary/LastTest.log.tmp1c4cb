@@ -1,0 +1,77 @@
+Start testing: May 11 13:41 RTZ 2 (çèìà)
+----------------------------------------------------------
+1/7 Testing: GraphTypesTests
+1/7 Test: GraphTypesTests
+Command: "C:/dev/GraphVisualizer/build/tests/Debug/GraphTypesTests.exe"
+Directory: C:/dev/GraphVisualizer/build/tests
+"GraphTypesTests" start time: May 11 13:41 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =  10.60 sec
+----------------------------------------------------------
+Test Failed.
+"GraphTypesTests" end time: May 11 13:42 RTZ 2 (çèìà)
+"GraphTypesTests" time elapsed: 00:00:10
+----------------------------------------------------------
+
+2/7 Testing: GraphBuilderTests
+2/7 Test: GraphBuilderTests
+Command: "C:/dev/GraphVisualizer/build/tests/Debug/GraphBuilderTests.exe"
+Directory: C:/dev/GraphVisualizer/build/tests
+"GraphBuilderTests" start time: May 11 13:42 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   1.05 sec
+----------------------------------------------------------
+Test Failed.
+"GraphBuilderTests" end time: May 11 13:42 RTZ 2 (çèìà)
+"GraphBuilderTests" time elapsed: 00:00:01
+----------------------------------------------------------
+
+3/7 Testing: MatrixFileParserTests
+3/7 Test: MatrixFileParserTests
+Command: "C:/dev/GraphVisualizer/build/tests/Debug/MatrixFileParserTests.exe"
+Directory: C:/dev/GraphVisualizer/build/tests
+"MatrixFileParserTests" start time: May 11 13:42 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =  16.92 sec
+----------------------------------------------------------
+Test Failed.
+"MatrixFileParserTests" end time: May 11 13:42 RTZ 2 (çèìà)
+"MatrixFileParserTests" time elapsed: 00:00:16
+----------------------------------------------------------
+
+4/7 Testing: LayoutEngineTests
+4/7 Test: LayoutEngineTests
+Command: "C:/dev/GraphVisualizer/build/tests/Debug/LayoutEngineTests.exe"
+Directory: C:/dev/GraphVisualizer/build/tests
+"LayoutEngineTests" start time: May 11 13:42 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   3.38 sec
+----------------------------------------------------------
+Test Failed.
+"LayoutEngineTests" end time: May 11 13:42 RTZ 2 (çèìà)
+"LayoutEngineTests" time elapsed: 00:00:03
+----------------------------------------------------------
+
+5/7 Testing: SvgRendererTests
+5/7 Test: SvgRendererTests
+Command: "C:/dev/GraphVisualizer/build/tests/Debug/SvgRendererTests.exe"
+Directory: C:/dev/GraphVisualizer/build/tests
+"SvgRendererTests" start time: May 11 13:42 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.61 sec
+----------------------------------------------------------
+Test Failed.
+"SvgRendererTests" end time: May 11 13:42 RTZ 2 (çèìà)
+"SvgRendererTests" time elapsed: 00:00:00
+----------------------------------------------------------
+

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="800" viewBox="0 0 1000 800">
+<rect width="100%" height="100%" fill="#f8fafc" />
+<line x1="466.971" y1="121.971" x2="678.029" y2="333.029" stroke="#1f2937" stroke-width="2.5" />
+<line x1="433.029" y1="121.971" x2="221.971" y2="333.029" stroke="#1f2937" stroke-width="2.5" />
+<line x1="678.029" y1="366.971" x2="466.971" y2="578.029" stroke="#1f2937" stroke-width="2.5" />
+<line x1="433.029" y1="578.029" x2="221.971" y2="366.971" stroke="#1f2937" stroke-width="2.5" />
+<circle cx="450" cy="105" r="24" fill="#ffffff" stroke="#2563eb" stroke-width="3" />
+<text x="450" y="105" text-anchor="middle" dominant-baseline="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#0f172a">A</text>
+<circle cx="695" cy="350" r="24" fill="#ffffff" stroke="#2563eb" stroke-width="3" />
+<text x="695" y="350" text-anchor="middle" dominant-baseline="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#0f172a">B</text>
+<circle cx="450" cy="595" r="24" fill="#ffffff" stroke="#2563eb" stroke-width="3" />
+<text x="450" y="595" text-anchor="middle" dominant-baseline="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#0f172a">C</text>
+<circle cx="205" cy="350" r="24" fill="#ffffff" stroke="#2563eb" stroke-width="3" />
+<text x="205" y="350" text-anchor="middle" dominant-baseline="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#0f172a">D</text>
+</svg>

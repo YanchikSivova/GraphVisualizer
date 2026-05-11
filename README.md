@@ -49,6 +49,25 @@ cmake --build build
 
 Проект собирается в отдельной директории `build/` (out-of-source build).
 
+## Тестирование
+
+Тесты находятся в каталоге `tests/` и собираются в `build/tests`. Набор включает unit-тесты классов и отдельные сценарные мини-программы.
+
+```powershell
+cmake -S . -B build
+cmake --build build --config Debug
+ctest --test-dir build -C Debug --output-on-failure
+```
+Запустить конкретный сценарий напрямую:
+```powershell
+.\build\tests\Debug\ScenarioSmallUndirected.exe
+.\build\tests\Debug\ScenarioDirectedExport.exe
+.\build\tests\Debug\ScenarioFileMatrix.exe
+.\build\tests\Debug\ScenarioInvalidFile.exe
+.\build\tests\Debug\ScenarioLargeGraph.
+```
+Список реализованных сценариев описан в `tests/TEST_SCENARIOS.md`.
+
 ## Запуск
 
 Для текущей сборки через Visual Studio/MSVC исполняемый файл создается в подпапке `Debug`:
@@ -76,3 +95,4 @@ C:\Qt\6.8.2\msvc2022_64\bin\windeployqt.exe build\Debug\GraphVisualizer.exe
 ## Использованные сторонние библиотеки
 
 - Qt 6 Widgets
+- Catch2-style test runner для unit-тестов

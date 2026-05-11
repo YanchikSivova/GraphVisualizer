@@ -22,10 +22,9 @@ endif()
 
 find_package(Qt6 REQUIRED COMPONENTS Widgets)
 
-add_executable(GraphVisualizer)
+add_library(GraphVisualizerCore STATIC)
 
-target_sources(GraphVisualizer PRIVATE
-    src/main.cpp
+target_sources(GraphVisualizerCore PRIVATE
     src/MainWindow.cpp
     src/GraphBuilder.cpp
     src/MatrixFileParser.cpp
@@ -41,9 +40,15 @@ target_sources(GraphVisualizer PRIVATE
     include/GraphVisualizer/GraphPreviewWidget.h
 )
 
-target_include_directories(GraphVisualizer
-    PRIVATE
+target_include_directories(GraphVisualizerCore
+    PUBLIC
         ${CMAKE_CURRENT_SOURCE_DIR}/include
 )
 
-target_link_libraries(GraphVisualizer PRIVATE Qt6::Widgets)
+target_link_libraries(GraphVisualizerCore PUBLIC Qt6::Widgets)
+
+add_executable(GraphVisualizer src/main.cpp)
+target_link_libraries(GraphVisualizer PRIVATE GraphVisualizerCore)
+
+enable_testing()
+add_subdirectory(tests)

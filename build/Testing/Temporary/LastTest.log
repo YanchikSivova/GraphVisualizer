@@ -1,0 +1,251 @@
+Start testing: May 11 13:50 RTZ 2 (çèìà)
+----------------------------------------------------------
+1/12 Testing: GraphTypesTests
+1/12 Test: GraphTypesTests
+Command: "C:/dev/GraphVisualizer/build/tests/Debug/GraphTypesTests.exe"
+Directory: C:/dev/GraphVisualizer/build/tests
+"GraphTypesTests" start time: May 11 13:50 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+[ OK ] Vertex::setPosition stores zero coordinates
+[ OK ] Vertex::setPosition stores positive coordinates
+[ OK ] Vertex::setPosition stores negative coordinates
+[ OK ] Vertex::setPosition stores mixed-sign coordinates
+[ OK ] Vertex::setPosition overwrites previous coordinates
+5 passed, 0 failed
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"GraphTypesTests" end time: May 11 13:50 RTZ 2 (çèìà)
+"GraphTypesTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/12 Testing: GraphBuilderTests
+2/12 Test: GraphBuilderTests
+Command: "C:/dev/GraphVisualizer/build/tests/Debug/GraphBuilderTests.exe"
+Directory: C:/dev/GraphVisualizer/build/tests
+"GraphBuilderTests" start time: May 11 13:50 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+[ OK ] GraphBuilder::generateLabel returns first alphabet label
+[ OK ] GraphBuilder::generateLabel returns last plain alphabet label
+[ OK ] GraphBuilder::generateLabel adds one suffix after alphabet
+[ OK ] GraphBuilder::generateLabel keeps suffix group for second alphabet
+[ OK ] GraphBuilder::generateLabel adds multiple suffixes for later groups
+[ OK ] GraphBuilder::detectDirected returns false for symmetric matrix
+[ OK ] GraphBuilder::detectDirected returns true for asymmetric matrix
+[ OK ] GraphBuilder::detectDirected accepts loops as undirected
+[ OK ] GraphBuilder::detectDirected returns false for one vertex
+[ OK ] GraphBuilder::detectDirected rejects non-square matrix
+[ OK ] GraphBuilder::build creates vertices with generated labels
+[ OK ] GraphBuilder::build creates one undirected edge for symmetric pair
+[ OK ] GraphBuilder::build preserves both directed directions
+[ OK ] GraphBuilder::build marks loop edges
+[ OK ] GraphBuilder::build rejects empty matrix
+[ OK ] GraphBuilder::build rejects non-square matrix
+16 passed, 0 failed
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"GraphBuilderTests" end time: May 11 13:50 RTZ 2 (çèìà)
+"GraphBuilderTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/12 Testing: MatrixFileParserTests
+3/12 Test: MatrixFileParserTests
+Command: "C:/dev/GraphVisualizer/build/tests/Debug/MatrixFileParserTests.exe"
+Directory: C:/dev/GraphVisualizer/build/tests
+"MatrixFileParserTests" start time: May 11 13:50 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+[ OK ] MatrixFileParser::parseFile parses valid square matrix
+[ OK ] MatrixFileParser::parseFile ignores empty lines and extra spaces
+[ OK ] MatrixFileParser::parseFile rejects missing file
+[ OK ] MatrixFileParser::parseFile rejects empty file
+[ OK ] MatrixFileParser::parseFile rejects non-binary token
+[ OK ] MatrixFileParser::parseFile rejects wrong row count
+[ OK ] MatrixFileParser::parseFile rejects wrong column count
+7 passed, 0 failed
+<end of output>
+Test time =   0.07 sec
+----------------------------------------------------------
+Test Passed.
+"MatrixFileParserTests" end time: May 11 13:50 RTZ 2 (çèìà)
+"MatrixFileParserTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/12 Testing: LayoutEngineTests
+4/12 Test: LayoutEngineTests
+Command: "C:/dev/GraphVisualizer/build/tests/Debug/LayoutEngineTests.exe"
+Directory: C:/dev/GraphVisualizer/build/tests
+"LayoutEngineTests" start time: May 11 13:50 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+[ OK ] LayoutEngine::calculatePositions leaves empty graph unchanged
+[ OK ] LayoutEngine::calculatePositions places one vertex on top of circle
+[ OK ] LayoutEngine::calculatePositions keeps vertex count
+[ OK ] LayoutEngine::calculatePositions assigns distinct positions
+[ OK ] LayoutEngine::calculatePositions respects custom dimensions
+[ OK ] LayoutEngine::calculatePositions skips loops during edge avoidance
+6 passed, 0 failed
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"LayoutEngineTests" end time: May 11 13:50 RTZ 2 (çèìà)
+"LayoutEngineTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/12 Testing: SvgRendererTests
+5/12 Test: SvgRendererTests
+Command: "C:/dev/GraphVisualizer/build/tests/Debug/SvgRendererTests.exe"
+Directory: C:/dev/GraphVisualizer/build/tests
+"SvgRendererTests" start time: May 11 13:50 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+[ OK ] SvgRenderer::render writes XML and svg root
+[ OK ] SvgRenderer::render writes requested dimensions
+[ OK ] SvgRenderer::render draws vertices
+[ OK ] SvgRenderer::render escapes vertex labels
+[ OK ] SvgRenderer::render draws undirected edge without arrow polygon
+[ OK ] SvgRenderer::render draws directed edge with arrow polygon
+[ OK ] SvgRenderer::render draws loop edge as path
+7 passed, 0 failed
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"SvgRendererTests" end time: May 11 13:50 RTZ 2 (çèìà)
+"SvgRendererTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/12 Testing: GraphPreviewWidgetTests
+6/12 Test: GraphPreviewWidgetTests
+Command: "C:/dev/GraphVisualizer/build/tests/Debug/GraphPreviewWidgetTests.exe"
+Directory: C:/dev/GraphVisualizer/build/tests
+"GraphPreviewWidgetTests" start time: May 11 13:50 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+[ OK ] GraphPreviewWidget constructs without parent
+[ OK ] GraphPreviewWidget reports expected minimum width
+[ OK ] GraphPreviewWidget reports expected minimum height
+[ OK ] GraphPreviewWidget accepts graph data
+[ OK ] GraphPreviewWidget clears graph data
+5 passed, 0 failed
+<end of output>
+Test time =   0.19 sec
+----------------------------------------------------------
+Test Passed.
+"GraphPreviewWidgetTests" end time: May 11 13:50 RTZ 2 (çèìà)
+"GraphPreviewWidgetTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/12 Testing: MainWindowTests
+7/12 Test: MainWindowTests
+Command: "C:/dev/GraphVisualizer/build/tests/Debug/MainWindowTests.exe"
+Directory: C:/dev/GraphVisualizer/build/tests
+"MainWindowTests" start time: May 11 13:50 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+QFontDatabase: Cannot find font directory C:/Qt/6.8.2/msvc2022_64/lib/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+QFontDatabase: Cannot find font directory C:/Qt/6.8.2/msvc2022_64/lib/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+QFontDatabase: Cannot find font directory C:/Qt/6.8.2/msvc2022_64/lib/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+QFontDatabase: Cannot find font directory C:/Qt/6.8.2/msvc2022_64/lib/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+QFontDatabase: Cannot find font directory C:/Qt/6.8.2/msvc2022_64/lib/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+[ OK ] MainWindow constructs with default state
+[ OK ] MainWindow creates vertex count spin box
+[ OK ] MainWindow default vertex count is five
+[ OK ] MainWindow has directed graph checkbox
+[ OK ] MainWindow creates command buttons
+5 passed, 0 failed
+<end of output>
+Test time =   0.30 sec
+----------------------------------------------------------
+Test Passed.
+"MainWindowTests" end time: May 11 13:50 RTZ 2 (çèìà)
+"MainWindowTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/12 Testing: ScenarioSmallUndirected
+8/12 Test: ScenarioSmallUndirected
+Command: "C:/dev/GraphVisualizer/build/tests/Debug/ScenarioSmallUndirected.exe"
+Directory: C:/dev/GraphVisualizer/build/tests
+"ScenarioSmallUndirected" start time: May 11 13:50 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioSmallUndirected" end time: May 11 13:50 RTZ 2 (çèìà)
+"ScenarioSmallUndirected" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/12 Testing: ScenarioDirectedExport
+9/12 Test: ScenarioDirectedExport
+Command: "C:/dev/GraphVisualizer/build/tests/Debug/ScenarioDirectedExport.exe"
+Directory: C:/dev/GraphVisualizer/build/tests
+"ScenarioDirectedExport" start time: May 11 13:50 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioDirectedExport" end time: May 11 13:50 RTZ 2 (çèìà)
+"ScenarioDirectedExport" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/12 Testing: ScenarioFileMatrix
+10/12 Test: ScenarioFileMatrix
+Command: "C:/dev/GraphVisualizer/build/tests/Debug/ScenarioFileMatrix.exe"
+Directory: C:/dev/GraphVisualizer/build/tests
+"ScenarioFileMatrix" start time: May 11 13:50 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioFileMatrix" end time: May 11 13:50 RTZ 2 (çèìà)
+"ScenarioFileMatrix" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/12 Testing: ScenarioInvalidFile
+11/12 Test: ScenarioInvalidFile
+Command: "C:/dev/GraphVisualizer/build/tests/Debug/ScenarioInvalidFile.exe"
+Directory: C:/dev/GraphVisualizer/build/tests
+"ScenarioInvalidFile" start time: May 11 13:50 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioInvalidFile" end time: May 11 13:50 RTZ 2 (çèìà)
+"ScenarioInvalidFile" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/12 Testing: ScenarioLargeGraph
+12/12 Test: ScenarioLargeGraph
+Command: "C:/dev/GraphVisualizer/build/tests/Debug/ScenarioLargeGraph.exe"
+Directory: C:/dev/GraphVisualizer/build/tests
+"ScenarioLargeGraph" start time: May 11 13:50 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioLargeGraph" end time: May 11 13:50 RTZ 2 (çèìà)
+"ScenarioLargeGraph" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: May 11 13:50 RTZ 2 (çèìà)

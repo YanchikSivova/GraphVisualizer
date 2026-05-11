@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="800" viewBox="0 0 1000 800">
+<rect width="100%" height="100%" fill="#f8fafc" />
+<line x1="462" y1="125.785" x2="642.976" y2="439.245" stroke="#1f2937" stroke-width="2.5" />
+<polygon points="650.676,452.581 635.748,442.725 649.604,434.725" fill="#1f2937" />
+<line x1="638.176" y1="472.5" x2="276.224" y2="472.5" stroke="#1f2937" stroke-width="2.5" />
+<polygon points="260.824,472.5 276.824,464.5 276.824,480.5" fill="#1f2937" />
+<line x1="249.824" y1="451.715" x2="430.8" y2="138.255" stroke="#1f2937" stroke-width="2.5" />
+<polygon points="438.5,124.919 437.428,142.775 423.572,134.775" fill="#1f2937" />
+<circle cx="450" cy="105" r="24" fill="#ffffff" stroke="#2563eb" stroke-width="3" />
+<text x="450" y="105" text-anchor="middle" dominant-baseline="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#0f172a">A</text>
+<circle cx="662.176" cy="472.5" r="24" fill="#ffffff" stroke="#2563eb" stroke-width="3" />
+<text x="662.176" y="472.5" text-anchor="middle" dominant-baseline="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#0f172a">B</text>
+<circle cx="237.824" cy="472.5" r="24" fill="#ffffff" stroke="#2563eb" stroke-width="3" />
+<text x="237.824" y="472.5" text-anchor="middle" dominant-baseline="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#0f172a">C</text>
+</svg>

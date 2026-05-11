@@ -5,7 +5,43 @@
       <FullPath>C:\dev\GraphVisualizer\build\x64\Debug\ZERO_CHECK</FullPath>
     </ProjectOutput>
     <ProjectOutput>
+      <FullPath>C:\dev\GraphVisualizer\build\tests\Debug\GraphBuilderTests.exe</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>C:\dev\GraphVisualizer\build\tests\Debug\GraphPreviewWidgetTests.exe</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>C:\dev\GraphVisualizer\build\tests\Debug\GraphTypesTests.exe</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
       <FullPath>C:\dev\GraphVisualizer\build\Debug\GraphVisualizer.exe</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>C:\dev\GraphVisualizer\build\tests\Debug\LayoutEngineTests.exe</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>C:\dev\GraphVisualizer\build\tests\Debug\MainWindowTests.exe</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>C:\dev\GraphVisualizer\build\tests\Debug\MatrixFileParserTests.exe</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>C:\dev\GraphVisualizer\build\tests\Debug\ScenarioDirectedExport.exe</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>C:\dev\GraphVisualizer\build\tests\Debug\ScenarioFileMatrix.exe</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>C:\dev\GraphVisualizer\build\tests\Debug\ScenarioInvalidFile.exe</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>C:\dev\GraphVisualizer\build\tests\Debug\ScenarioLargeGraph.exe</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>C:\dev\GraphVisualizer\build\tests\Debug\ScenarioSmallUndirected.exe</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>C:\dev\GraphVisualizer\build\tests\Debug\SvgRendererTests.exe</FullPath>
     </ProjectOutput>
     <ProjectOutput>
       <FullPath>C:\dev\GraphVisualizer\build\x64\Debug\ALL_BUILD</FullPath>
