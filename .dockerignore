@@ -1,0 +1,14 @@
+.git
+build
+cmake-build-*
+*.user
+*.suo
+*.pdb
+*.ilk
+*.obj
+*.exe
+*.lib
+*.dll
+graph.svg
+scenario_*.svg
+scenario_*.txt

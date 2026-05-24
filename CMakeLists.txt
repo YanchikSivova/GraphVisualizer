@@ -50,5 +50,9 @@ target_link_libraries(GraphVisualizerCore PUBLIC Qt6::Widgets)
 add_executable(GraphVisualizer src/main.cpp)
 target_link_libraries(GraphVisualizer PRIVATE GraphVisualizerCore)
 
+install(TARGETS GraphVisualizer
+    RUNTIME DESTINATION bin
+)
+
 enable_testing()
 add_subdirectory(tests)

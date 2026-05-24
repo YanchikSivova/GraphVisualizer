@@ -1,10 +1,10 @@
-Start testing: May 11 13:50 RTZ 2 (çèìà)
+Start testing: May 21 10:10 RTZ 2 (çèìà)
 ----------------------------------------------------------
 1/12 Testing: GraphTypesTests
 1/12 Test: GraphTypesTests
 Command: "C:/dev/GraphVisualizer/build/tests/Debug/GraphTypesTests.exe"
 Directory: C:/dev/GraphVisualizer/build/tests
-"GraphTypesTests" start time: May 11 13:50 RTZ 2 (çèìà)
+"GraphTypesTests" start time: May 21 10:10 RTZ 2 (çèìà)
 Output:
 ----------------------------------------------------------
 [ OK ] Vertex::setPosition stores zero coordinates
@@ -14,10 +14,10 @@ Output:
 [ OK ] Vertex::setPosition overwrites previous coordinates
 5 passed, 0 failed
 <end of output>
-Test time =   0.05 sec
+Test time =   0.04 sec
 ----------------------------------------------------------
 Test Passed.
-"GraphTypesTests" end time: May 11 13:50 RTZ 2 (çèìà)
+"GraphTypesTests" end time: May 21 10:10 RTZ 2 (çèìà)
 "GraphTypesTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -25,7 +25,7 @@ Test Passed.
 2/12 Test: GraphBuilderTests
 Command: "C:/dev/GraphVisualizer/build/tests/Debug/GraphBuilderTests.exe"
 Directory: C:/dev/GraphVisualizer/build/tests
-"GraphBuilderTests" start time: May 11 13:50 RTZ 2 (çèìà)
+"GraphBuilderTests" start time: May 21 10:10 RTZ 2 (çèìà)
 Output:
 ----------------------------------------------------------
 [ OK ] GraphBuilder::generateLabel returns first alphabet label
@@ -46,10 +46,10 @@ Output:
 [ OK ] GraphBuilder::build rejects non-square matrix
 16 passed, 0 failed
 <end of output>
-Test time =   0.05 sec
+Test time =   0.04 sec
 ----------------------------------------------------------
 Test Passed.
-"GraphBuilderTests" end time: May 11 13:50 RTZ 2 (çèìà)
+"GraphBuilderTests" end time: May 21 10:10 RTZ 2 (çèìà)
 "GraphBuilderTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -57,7 +57,7 @@ Test Passed.
 3/12 Test: MatrixFileParserTests
 Command: "C:/dev/GraphVisualizer/build/tests/Debug/MatrixFileParserTests.exe"
 Directory: C:/dev/GraphVisualizer/build/tests
-"MatrixFileParserTests" start time: May 11 13:50 RTZ 2 (çèìà)
+"MatrixFileParserTests" start time: May 21 10:10 RTZ 2 (çèìà)
 Output:
 ----------------------------------------------------------
 [ OK ] MatrixFileParser::parseFile parses valid square matrix
@@ -69,10 +69,10 @@ Output:
 [ OK ] MatrixFileParser::parseFile rejects wrong column count
 7 passed, 0 failed
 <end of output>
-Test time =   0.07 sec
+Test time =   0.08 sec
 ----------------------------------------------------------
 Test Passed.
-"MatrixFileParserTests" end time: May 11 13:50 RTZ 2 (çèìà)
+"MatrixFileParserTests" end time: May 21 10:10 RTZ 2 (çèìà)
 "MatrixFileParserTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -80,7 +80,7 @@ Test Passed.
 4/12 Test: LayoutEngineTests
 Command: "C:/dev/GraphVisualizer/build/tests/Debug/LayoutEngineTests.exe"
 Directory: C:/dev/GraphVisualizer/build/tests
-"LayoutEngineTests" start time: May 11 13:50 RTZ 2 (çèìà)
+"LayoutEngineTests" start time: May 21 10:10 RTZ 2 (çèìà)
 Output:
 ----------------------------------------------------------
 [ OK ] LayoutEngine::calculatePositions leaves empty graph unchanged
@@ -91,10 +91,10 @@ Output:
 [ OK ] LayoutEngine::calculatePositions skips loops during edge avoidance
 6 passed, 0 failed
 <end of output>
-Test time =   0.03 sec
+Test time =   0.04 sec
 ----------------------------------------------------------
 Test Passed.
-"LayoutEngineTests" end time: May 11 13:50 RTZ 2 (çèìà)
+"LayoutEngineTests" end time: May 21 10:10 RTZ 2 (çèìà)
 "LayoutEngineTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -102,7 +102,7 @@ Test Passed.
 5/12 Test: SvgRendererTests
 Command: "C:/dev/GraphVisualizer/build/tests/Debug/SvgRendererTests.exe"
 Directory: C:/dev/GraphVisualizer/build/tests
-"SvgRendererTests" start time: May 11 13:50 RTZ 2 (çèìà)
+"SvgRendererTests" start time: May 21 10:10 RTZ 2 (çèìà)
 Output:
 ----------------------------------------------------------
 [ OK ] SvgRenderer::render writes XML and svg root
@@ -117,7 +117,7 @@ Output:
 Test time =   0.04 sec
 ----------------------------------------------------------
 Test Passed.
-"SvgRendererTests" end time: May 11 13:50 RTZ 2 (çèìà)
+"SvgRendererTests" end time: May 21 10:10 RTZ 2 (çèìà)
 "SvgRendererTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -125,7 +125,7 @@ Test Passed.
 6/12 Test: GraphPreviewWidgetTests
 Command: "C:/dev/GraphVisualizer/build/tests/Debug/GraphPreviewWidgetTests.exe"
 Directory: C:/dev/GraphVisualizer/build/tests
-"GraphPreviewWidgetTests" start time: May 11 13:50 RTZ 2 (çèìà)
+"GraphPreviewWidgetTests" start time: May 21 10:10 RTZ 2 (çèìà)
 Output:
 ----------------------------------------------------------
 [ OK ] GraphPreviewWidget constructs without parent
@@ -135,10 +135,10 @@ Output:
 [ OK ] GraphPreviewWidget clears graph data
 5 passed, 0 failed
 <end of output>
-Test time =   0.19 sec
+Test time =   0.13 sec
 ----------------------------------------------------------
 Test Passed.
-"GraphPreviewWidgetTests" end time: May 11 13:50 RTZ 2 (çèìà)
+"GraphPreviewWidgetTests" end time: May 21 10:10 RTZ 2 (çèìà)
 "GraphPreviewWidgetTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -146,19 +146,9 @@ Test Passed.
 7/12 Test: MainWindowTests
 Command: "C:/dev/GraphVisualizer/build/tests/Debug/MainWindowTests.exe"
 Directory: C:/dev/GraphVisualizer/build/tests
-"MainWindowTests" start time: May 11 13:50 RTZ 2 (çèìà)
+"MainWindowTests" start time: May 21 10:10 RTZ 2 (çèìà)
 Output:
 ----------------------------------------------------------
-QFontDatabase: Cannot find font directory C:/Qt/6.8.2/msvc2022_64/lib/fonts.
-Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
-QFontDatabase: Cannot find font directory C:/Qt/6.8.2/msvc2022_64/lib/fonts.
-Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
-QFontDatabase: Cannot find font directory C:/Qt/6.8.2/msvc2022_64/lib/fonts.
-Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
-QFontDatabase: Cannot find font directory C:/Qt/6.8.2/msvc2022_64/lib/fonts.
-Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
-QFontDatabase: Cannot find font directory C:/Qt/6.8.2/msvc2022_64/lib/fonts.
-Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
 [ OK ] MainWindow constructs with default state
 [ OK ] MainWindow creates vertex count spin box
 [ OK ] MainWindow default vertex count is five
@@ -166,10 +156,10 @@ Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.githu
 [ OK ] MainWindow creates command buttons
 5 passed, 0 failed
 <end of output>
-Test time =   0.30 sec
+Test time =   0.18 sec
 ----------------------------------------------------------
 Test Passed.
-"MainWindowTests" end time: May 11 13:50 RTZ 2 (çèìà)
+"MainWindowTests" end time: May 21 10:10 RTZ 2 (çèìà)
 "MainWindowTests" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -177,14 +167,14 @@ Test Passed.
 8/12 Test: ScenarioSmallUndirected
 Command: "C:/dev/GraphVisualizer/build/tests/Debug/ScenarioSmallUndirected.exe"
 Directory: C:/dev/GraphVisualizer/build/tests
-"ScenarioSmallUndirected" start time: May 11 13:50 RTZ 2 (çèìà)
+"ScenarioSmallUndirected" start time: May 21 10:10 RTZ 2 (çèìà)
 Output:
 ----------------------------------------------------------
 <end of output>
 Test time =   0.05 sec
 ----------------------------------------------------------
 Test Passed.
-"ScenarioSmallUndirected" end time: May 11 13:50 RTZ 2 (çèìà)
+"ScenarioSmallUndirected" end time: May 21 10:10 RTZ 2 (çèìà)
 "ScenarioSmallUndirected" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -192,14 +182,14 @@ Test Passed.
 9/12 Test: ScenarioDirectedExport
 Command: "C:/dev/GraphVisualizer/build/tests/Debug/ScenarioDirectedExport.exe"
 Directory: C:/dev/GraphVisualizer/build/tests
-"ScenarioDirectedExport" start time: May 11 13:50 RTZ 2 (çèìà)
+"ScenarioDirectedExport" start time: May 21 10:10 RTZ 2 (çèìà)
 Output:
 ----------------------------------------------------------
 <end of output>
-Test time =   0.05 sec
+Test time =   0.03 sec
 ----------------------------------------------------------
 Test Passed.
-"ScenarioDirectedExport" end time: May 11 13:50 RTZ 2 (çèìà)
+"ScenarioDirectedExport" end time: May 21 10:10 RTZ 2 (çèìà)
 "ScenarioDirectedExport" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -207,14 +197,14 @@ Test Passed.
 10/12 Test: ScenarioFileMatrix
 Command: "C:/dev/GraphVisualizer/build/tests/Debug/ScenarioFileMatrix.exe"
 Directory: C:/dev/GraphVisualizer/build/tests
-"ScenarioFileMatrix" start time: May 11 13:50 RTZ 2 (çèìà)
+"ScenarioFileMatrix" start time: May 21 10:10 RTZ 2 (çèìà)
 Output:
 ----------------------------------------------------------
 <end of output>
-Test time =   0.05 sec
+Test time =   0.03 sec
 ----------------------------------------------------------
 Test Passed.
-"ScenarioFileMatrix" end time: May 11 13:50 RTZ 2 (çèìà)
+"ScenarioFileMatrix" end time: May 21 10:10 RTZ 2 (çèìà)
 "ScenarioFileMatrix" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -222,14 +212,14 @@ Test Passed.
 11/12 Test: ScenarioInvalidFile
 Command: "C:/dev/GraphVisualizer/build/tests/Debug/ScenarioInvalidFile.exe"
 Directory: C:/dev/GraphVisualizer/build/tests
-"ScenarioInvalidFile" start time: May 11 13:50 RTZ 2 (çèìà)
+"ScenarioInvalidFile" start time: May 21 10:10 RTZ 2 (çèìà)
 Output:
 ----------------------------------------------------------
 <end of output>
-Test time =   0.04 sec
+Test time =   0.03 sec
 ----------------------------------------------------------
 Test Passed.
-"ScenarioInvalidFile" end time: May 11 13:50 RTZ 2 (çèìà)
+"ScenarioInvalidFile" end time: May 21 10:10 RTZ 2 (çèìà)
 "ScenarioInvalidFile" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -237,15 +227,15 @@ Test Passed.
 12/12 Test: ScenarioLargeGraph
 Command: "C:/dev/GraphVisualizer/build/tests/Debug/ScenarioLargeGraph.exe"
 Directory: C:/dev/GraphVisualizer/build/tests
-"ScenarioLargeGraph" start time: May 11 13:50 RTZ 2 (çèìà)
+"ScenarioLargeGraph" start time: May 21 10:10 RTZ 2 (çèìà)
 Output:
 ----------------------------------------------------------
 <end of output>
-Test time =   0.04 sec
+Test time =   0.03 sec
 ----------------------------------------------------------
 Test Passed.
-"ScenarioLargeGraph" end time: May 11 13:50 RTZ 2 (çèìà)
+"ScenarioLargeGraph" end time: May 21 10:10 RTZ 2 (çèìà)
 "ScenarioLargeGraph" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-End testing: May 11 13:50 RTZ 2 (çèìà)
+End testing: May 21 10:10 RTZ 2 (çèìà)

@@ -1,13 +1,13 @@
-GraphTypesTests 4 0.0121936
-GraphBuilderTests 4 0.0117427
-MatrixFileParserTests 4 0.01731
-LayoutEngineTests 4 0.00839018
-SvgRendererTests 4 0.0111482
-GraphPreviewWidgetTests 4 0.0468138
-MainWindowTests 4 0.0757572
-ScenarioSmallUndirected 4 0.0126137
-ScenarioDirectedExport 4 0.0117749
-ScenarioFileMatrix 4 0.011385
-ScenarioInvalidFile 4 0.0109264
-ScenarioLargeGraph 4 0.0105023
+GraphTypesTests 9 0.00480484
+GraphBuilderTests 9 0.00444136
+MatrixFileParserTests 9 0.00923189
+LayoutEngineTests 9 0.00494554
+SvgRendererTests 9 0.00473023
+GraphPreviewWidgetTests 9 0.0144313
+MainWindowTests 9 0.0195108
+ScenarioSmallUndirected 9 0.0054577
+ScenarioDirectedExport 9 0.00363143
+ScenarioFileMatrix 9 0.00350724
+ScenarioInvalidFile 9 0.0033384
+ScenarioLargeGraph 9 0.00308313
 ---

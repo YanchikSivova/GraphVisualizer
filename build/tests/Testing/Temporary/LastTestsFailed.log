@@ -1,0 +1,12 @@
+1:GraphTypesTests
+2:GraphBuilderTests
+3:MatrixFileParserTests
+4:LayoutEngineTests
+5:SvgRendererTests
+6:GraphPreviewWidgetTests
+7:MainWindowTests
+8:ScenarioSmallUndirected
+9:ScenarioDirectedExport
+10:ScenarioFileMatrix
+11:ScenarioInvalidFile
+12:ScenarioLargeGraph

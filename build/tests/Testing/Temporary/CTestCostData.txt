@@ -1,0 +1,25 @@
+GraphTypesTests 0 0
+GraphBuilderTests 0 0
+MatrixFileParserTests 0 0
+LayoutEngineTests 0 0
+SvgRendererTests 0 0
+GraphPreviewWidgetTests 0 0
+MainWindowTests 0 0
+ScenarioSmallUndirected 0 0
+ScenarioDirectedExport 0 0
+ScenarioFileMatrix 0 0
+ScenarioInvalidFile 0 0
+ScenarioLargeGraph 0 0
+---
+GraphTypesTests
+GraphBuilderTests
+MatrixFileParserTests
+LayoutEngineTests
+SvgRendererTests
+GraphPreviewWidgetTests
+MainWindowTests
+ScenarioSmallUndirected
+ScenarioDirectedExport
+ScenarioFileMatrix
+ScenarioInvalidFile
+ScenarioLargeGraph

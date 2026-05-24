@@ -1,6 +1,7 @@
 C:/dev/GraphVisualizer/build/CMakeFiles/GraphVisualizerCore.dir
 C:/dev/GraphVisualizer/build/CMakeFiles/GraphVisualizer.dir
 C:/dev/GraphVisualizer/build/CMakeFiles/RUN_TESTS.dir
+C:/dev/GraphVisualizer/build/CMakeFiles/INSTALL.dir
 C:/dev/GraphVisualizer/build/CMakeFiles/ALL_BUILD.dir
 C:/dev/GraphVisualizer/build/CMakeFiles/ZERO_CHECK.dir
 C:/dev/GraphVisualizer/build/tests/CMakeFiles/Catch2WithMain.dir
@@ -17,3 +18,4 @@ C:/dev/GraphVisualizer/build/tests/CMakeFiles/ScenarioFileMatrix.dir
 C:/dev/GraphVisualizer/build/tests/CMakeFiles/ScenarioInvalidFile.dir
 C:/dev/GraphVisualizer/build/tests/CMakeFiles/ScenarioLargeGraph.dir
 C:/dev/GraphVisualizer/build/tests/CMakeFiles/RUN_TESTS.dir
+C:/dev/GraphVisualizer/build/tests/CMakeFiles/INSTALL.dir

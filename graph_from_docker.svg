@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="800" viewBox="0 0 1000 800">
+<rect width="100%" height="100%" fill="#f8fafc" />
+<line x1="473.501" y1="109.871" x2="551.344" y2="126.005" stroke="#1f2937" stroke-width="2.5" />
+<polygon points="566.423,129.13 549.133,133.716 552.38,118.049" fill="#1f2937" />
+<line x1="459.97" y1="126.831" x2="619.207" y2="475.511" stroke="#1f2937" stroke-width="2.5" />
+<polygon points="625.604,489.519 611.68,478.289 626.235,471.642" fill="#1f2937" />
+<line x1="426.196" y1="108.061" x2="342.654" y2="118.805" stroke="#1f2937" stroke-width="2.5" />
+<polygon points="327.38,120.769 342.229,110.794 344.269,126.663" fill="#1f2937" />
+<line x1="603.138" y1="153.151" x2="650.151" y2="217.258" stroke="#1f2937" stroke-width="2.5" />
+<polygon points="659.258,229.676 643.345,221.505 656.247,212.043" fill="#1f2937" />
+<line x1="578.9" y1="155.595" x2="397.047" y2="550.201" stroke="#1f2937" stroke-width="2.5" />
+<polygon points="390.602,564.187 390.033,546.308 404.564,553.004" fill="#1f2937" />
+<line x1="652.67" y1="235.248" x2="482.304" y2="125.761" stroke="#1f2937" stroke-width="2.5" />
+<polygon points="469.349,117.435 487.134,119.355 478.484,132.815" fill="#1f2937" />
+<line x1="676.275" y1="271.979" x2="687.041" y2="346.858" stroke="#1f2937" stroke-width="2.5" />
+<polygon points="689.233,362.101 679.037,347.403 694.875,345.126" fill="#1f2937" />
+<line x1="649.832" y1="254.985" x2="244.338" y2="374.049" stroke="#1f2937" stroke-width="2.5" />
+<polygon points="229.562,378.387 242.66,366.204 247.168,381.556" fill="#1f2937" />
+<line x1="682.536" y1="406.698" x2="651.111" y2="475.511" stroke="#1f2937" stroke-width="2.5" />
+<polygon points="644.713,489.519 644.083,471.642 658.637,478.289" fill="#1f2937" />
+<line x1="669.524" y1="377.951" x2="242.08" y2="249.319" stroke="#1f2937" stroke-width="2.5" />
+<polygon points="227.333,244.881 244.96,241.831 240.349,257.153" fill="#1f2937" />
+<line x1="614.969" y1="523.416" x2="551.329" y2="564.315" stroke="#1f2937" stroke-width="2.5" />
+<polygon points="538.373,572.641 547.508,557.261 556.158,570.721" fill="#1f2937" />
+<line x1="611.159" y1="510.441" x2="303.241" y2="510.441" stroke="#1f2937" stroke-width="2.5" />
+<polygon points="287.841,510.441 303.841,502.441 303.841,518.441" fill="#1f2937" />
+<path d="M 519.024 561.076 C 479.024 515.076, 559.024 515.076, 519.024 561.076" fill="none" stroke="#1f2937" stroke-width="2.5" />
+<polygon points="521.024,559.076 521.495,541.193 535.613,548.723" fill="#1f2937" />
+<line x1="495.024" y1="585.076" x2="419.376" y2="585.076" stroke="#1f2937" stroke-width="2.5" />
+<polygon points="403.976,585.076 419.976,577.076 419.976,593.076" fill="#1f2937" />
+<line x1="360.785" y1="572.1" x2="297.145" y2="531.201" stroke="#1f2937" stroke-width="2.5" />
+<polygon points="284.19,522.876 301.975,524.796 293.325,538.256" fill="#1f2937" />
+<line x1="370.131" y1="563.666" x2="222.66" y2="272.51" stroke="#1f2937" stroke-width="2.5" />
+<polygon points="215.702,258.772 230.068,269.43 215.794,276.66" fill="#1f2937" />
+<line x1="287.869" y1="503.679" x2="655.662" y2="395.686" stroke="#1f2937" stroke-width="2.5" />
+<polygon points="670.438,391.347 657.34,403.531 652.832,388.179" fill="#1f2937" />
+<line x1="254.871" y1="488.61" x2="223.446" y2="419.797" stroke="#1f2937" stroke-width="2.5" />
+<polygon points="217.048,405.789 230.972,417.019 216.418,423.666" fill="#1f2937" />
+<line x1="207.136" y1="360.87" x2="205.881" y2="276.649" stroke="#1f2937" stroke-width="2.5" />
+<polygon points="205.652,261.251 213.889,277.13 197.891,277.368" fill="#1f2937" />
+<line x1="215.856" y1="362.371" x2="291.189" y2="159.697" stroke="#1f2937" stroke-width="2.5" />
+<polygon points="296.554,145.262 298.478,163.046 283.481,157.472" fill="#1f2937" />
+<line x1="226.386" y1="226.775" x2="416.276" y2="123.365" stroke="#1f2937" stroke-width="2.5" />
+<polygon points="429.801,116 419.576,130.678 411.923,116.626" fill="#1f2937" />
+<line x1="327.303" y1="131.39" x2="636.483" y2="235.924" stroke="#1f2937" stroke-width="2.5" />
+<polygon points="651.071,240.857 633.352,243.311 638.477,228.153" fill="#1f2937" />
+<circle cx="450" cy="105" r="24" fill="#ffffff" stroke="#2563eb" stroke-width="3" />
+<text x="450" y="105" text-anchor="middle" dominant-baseline="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#0f172a">A</text>
+<circle cx="588.945" cy="133.798" r="24" fill="#ffffff" stroke="#2563eb" stroke-width="3" />
+<text x="588.945" y="133.798" text-anchor="middle" dominant-baseline="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#0f172a">B</text>
+<circle cx="672.86" cy="248.223" r="24" fill="#ffffff" stroke="#2563eb" stroke-width="3" />
+<text x="672.86" y="248.223" text-anchor="middle" dominant-baseline="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#0f172a">C</text>
+<circle cx="692.506" cy="384.867" r="24" fill="#ffffff" stroke="#2563eb" stroke-width="3" />
+<text x="692.506" y="384.867" text-anchor="middle" dominant-baseline="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#0f172a">D</text>
+<circle cx="635.159" cy="510.441" r="24" fill="#ffffff" stroke="#2563eb" stroke-width="3" />
+<text x="635.159" y="510.441" text-anchor="middle" dominant-baseline="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#0f172a">E</text>
+<circle cx="519.024" cy="585.076" r="24" fill="#ffffff" stroke="#2563eb" stroke-width="3" />
+<text x="519.024" y="585.076" text-anchor="middle" dominant-baseline="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#0f172a">F</text>
+<circle cx="380.976" cy="585.076" r="24" fill="#ffffff" stroke="#2563eb" stroke-width="3" />
+<text x="380.976" y="585.076" text-anchor="middle" dominant-baseline="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#0f172a">G</text>
+<circle cx="264.841" cy="510.441" r="24" fill="#ffffff" stroke="#2563eb" stroke-width="3" />
+<text x="264.841" y="510.441" text-anchor="middle" dominant-baseline="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#0f172a">H</text>
+<circle cx="207.494" cy="384.867" r="24" fill="#ffffff" stroke="#2563eb" stroke-width="3" />
+<text x="207.494" y="384.867" text-anchor="middle" dominant-baseline="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#0f172a">I</text>
+<circle cx="205.309" cy="238.253" r="24" fill="#ffffff" stroke="#2563eb" stroke-width="3" />
+<text x="205.309" y="238.253" text-anchor="middle" dominant-baseline="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#0f172a">J</text>
+<circle cx="304.568" cy="123.703" r="24" fill="#ffffff" stroke="#2563eb" stroke-width="3" />
+<text x="304.568" y="123.703" text-anchor="middle" dominant-baseline="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#0f172a">K</text>
+</svg>

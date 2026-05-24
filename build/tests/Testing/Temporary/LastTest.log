@@ -1,0 +1,195 @@
+Start testing: May 14 09:29 RTZ 2 (çèìà)
+----------------------------------------------------------
+Test not available without configuration.  (Missing "-C <config>"?)
+1/12 Testing: GraphTypesTests
+1/12 Test: GraphTypesTests
+Command: "NOT_AVAILABLE"
+Directory: C:/dev/GraphVisualizer/build/tests
+"GraphTypesTests" start time: 
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"GraphTypesTests" end time: May 14 09:29 RTZ 2 (çèìà)
+"GraphTypesTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+Test not available without configuration.  (Missing "-C <config>"?)
+2/12 Testing: GraphBuilderTests
+2/12 Test: GraphBuilderTests
+Command: "NOT_AVAILABLE"
+Directory: C:/dev/GraphVisualizer/build/tests
+"GraphBuilderTests" start time: 
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"GraphBuilderTests" end time: May 14 09:29 RTZ 2 (çèìà)
+"GraphBuilderTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+Test not available without configuration.  (Missing "-C <config>"?)
+3/12 Testing: MatrixFileParserTests
+3/12 Test: MatrixFileParserTests
+Command: "NOT_AVAILABLE"
+Directory: C:/dev/GraphVisualizer/build/tests
+"MatrixFileParserTests" start time: 
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"MatrixFileParserTests" end time: May 14 09:29 RTZ 2 (çèìà)
+"MatrixFileParserTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+Test not available without configuration.  (Missing "-C <config>"?)
+4/12 Testing: LayoutEngineTests
+4/12 Test: LayoutEngineTests
+Command: "NOT_AVAILABLE"
+Directory: C:/dev/GraphVisualizer/build/tests
+"LayoutEngineTests" start time: 
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"LayoutEngineTests" end time: May 14 09:29 RTZ 2 (çèìà)
+"LayoutEngineTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+Test not available without configuration.  (Missing "-C <config>"?)
+5/12 Testing: SvgRendererTests
+5/12 Test: SvgRendererTests
+Command: "NOT_AVAILABLE"
+Directory: C:/dev/GraphVisualizer/build/tests
+"SvgRendererTests" start time: 
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"SvgRendererTests" end time: May 14 09:29 RTZ 2 (çèìà)
+"SvgRendererTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+Test not available without configuration.  (Missing "-C <config>"?)
+6/12 Testing: GraphPreviewWidgetTests
+6/12 Test: GraphPreviewWidgetTests
+Command: "NOT_AVAILABLE"
+Directory: C:/dev/GraphVisualizer/build/tests
+"GraphPreviewWidgetTests" start time: 
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"GraphPreviewWidgetTests" end time: May 14 09:29 RTZ 2 (çèìà)
+"GraphPreviewWidgetTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+Test not available without configuration.  (Missing "-C <config>"?)
+7/12 Testing: MainWindowTests
+7/12 Test: MainWindowTests
+Command: "NOT_AVAILABLE"
+Directory: C:/dev/GraphVisualizer/build/tests
+"MainWindowTests" start time: 
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"MainWindowTests" end time: May 14 09:29 RTZ 2 (çèìà)
+"MainWindowTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+Test not available without configuration.  (Missing "-C <config>"?)
+8/12 Testing: ScenarioSmallUndirected
+8/12 Test: ScenarioSmallUndirected
+Command: "NOT_AVAILABLE"
+Directory: C:/dev/GraphVisualizer/build/tests
+"ScenarioSmallUndirected" start time: 
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioSmallUndirected" end time: May 14 09:29 RTZ 2 (çèìà)
+"ScenarioSmallUndirected" time elapsed: 00:00:00
+----------------------------------------------------------
+
+Test not available without configuration.  (Missing "-C <config>"?)
+9/12 Testing: ScenarioDirectedExport
+9/12 Test: ScenarioDirectedExport
+Command: "NOT_AVAILABLE"
+Directory: C:/dev/GraphVisualizer/build/tests
+"ScenarioDirectedExport" start time: 
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioDirectedExport" end time: May 14 09:29 RTZ 2 (çèìà)
+"ScenarioDirectedExport" time elapsed: 00:00:00
+----------------------------------------------------------
+
+Test not available without configuration.  (Missing "-C <config>"?)
+10/12 Testing: ScenarioFileMatrix
+10/12 Test: ScenarioFileMatrix
+Command: "NOT_AVAILABLE"
+Directory: C:/dev/GraphVisualizer/build/tests
+"ScenarioFileMatrix" start time: 
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioFileMatrix" end time: May 14 09:29 RTZ 2 (çèìà)
+"ScenarioFileMatrix" time elapsed: 00:00:00
+----------------------------------------------------------
+
+Test not available without configuration.  (Missing "-C <config>"?)
+11/12 Testing: ScenarioInvalidFile
+11/12 Test: ScenarioInvalidFile
+Command: "NOT_AVAILABLE"
+Directory: C:/dev/GraphVisualizer/build/tests
+"ScenarioInvalidFile" start time: 
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioInvalidFile" end time: May 14 09:29 RTZ 2 (çèìà)
+"ScenarioInvalidFile" time elapsed: 00:00:00
+----------------------------------------------------------
+
+Test not available without configuration.  (Missing "-C <config>"?)
+12/12 Testing: ScenarioLargeGraph
+12/12 Test: ScenarioLargeGraph
+Command: "NOT_AVAILABLE"
+Directory: C:/dev/GraphVisualizer/build/tests
+"ScenarioLargeGraph" start time: 
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ScenarioLargeGraph" end time: May 14 09:29 RTZ 2 (çèìà)
+"ScenarioLargeGraph" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: May 14 09:29 RTZ 2 (çèìà)
